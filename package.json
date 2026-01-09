@@ -1,0 +1,26 @@
+{
+  "name": "dims",
+  "version": "1.0.0",
+  "description": "Decentralized Identity Management System (DIMS) project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "test": "react-scripts test",
+  "eject": "react-scripts eject"
+},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "2.0.0",
+    "@types/chai": "4.3.7",
+    "@types/node": "^22.18.11",
+    "chai": "4.3.7",
+    "ethers": "5.7.2"
+  }
+}
